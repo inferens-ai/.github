@@ -2,7 +2,7 @@
 
 > **Governed B2B multi-agent DevOps orchestration, isolated Linux container sandboxes, and continual trace evaluation software (`SIC 62012`, UK Company No. `17609985`) — flat workspace licensing, `£0` per-seat tax, `0%` BYOK API markup.**
 
-[**inferens.ai**](https://inferens.ai/) · [**Platform & Pricing**](https://inferens.ai/platform/) · [**Runtime Proof Schemas**](https://inferens.ai/platform/#proof) · [**About & Leadership**](https://inferens.ai/about/) · [**B2B Terms**](https://inferens.ai/terms/) · [**Privacy Notice**](https://inferens.ai/privacy/) · [**`llms-full.txt`**](https://inferens.ai/llms-full.txt)
+[**inferens.ai**](https://inferens.ai/) · [**Platform & Pricing**](https://inferens.ai/platform/) · [**Trust & Security**](https://inferens.ai/trust/) · [**Runtime Proof Schemas**](https://inferens.ai/platform/#proof) · [**About & Leadership**](https://inferens.ai/about/) · [**B2B Terms**](https://inferens.ai/terms/) · [**Privacy Notice**](https://inferens.ai/privacy/) · [**`llms-full.txt`**](https://inferens.ai/llms-full.txt)
 
 ---
 
@@ -23,11 +23,11 @@
 
 ---
 
-### Inspectable Runtime, Gate & Evaluation Schemas
+### Inspectable Runtime, Gate & Evaluation Schemas — Illustrative Specimens (`· demo`)
 
-Customer workspaces run inside the customer's own UK/EU cloud tenancy and emit plain, verifiable JSON/JSONL policy and telemetry records (zero black-box vendor lock-in):
+Customer workspaces run inside the customer's own UK/EU cloud tenancy and emit plain, verifiable JSON/JSONL policy and telemetry records (illustrative `acme-uk/claims-router` specimens below; full end-to-end trace at [`inferens.ai/trust/#sample-audit-trace`](https://inferens.ai/trust/#sample-audit-trace)):
 
-#### 1. Ephemeral Container & Refspec Isolation Policy (`sandbox-policy.json`)
+#### 1. Ephemeral Container & Refspec Isolation Policy Specimen (`sandbox-policy.json` · demo)
 ```json
 {
   "runtime": "linux-oci-rootless",
@@ -40,7 +40,7 @@ Customer workspaces run inside the customer's own UK/EU cloud tenancy and emit p
 }
 ```
 
-#### 2. SHA-Pinned MCP Policy & Human Merge Receipt (`decision-receipt.json`)
+#### 2. SHA-Pinned MCP Policy & Human Merge Receipt Specimen (`decision-receipt.json` · demo)
 ```json
 {
   "gate_kind": "tier0_production_merge",
@@ -53,7 +53,7 @@ Customer workspaces run inside the customer's own UK/EU cloud tenancy and emit p
 }
 ```
 
-#### 3. Off-Hours Trace Replay & Zero-Markup BYOK Telemetry (`eval-trace.jsonl`)
+#### 3. Off-Hours Trace Replay & Zero-Markup BYOK Telemetry Specimen (`eval-trace.jsonl` · demo)
 ```json
 {"suite":"pr_regression_replay","tests_before":"41/44","tests_after":"44/44","regressions":0,"wall_ms":18420,"byok_in_tok":14280,"byok_out_tok":2190,"vendor_api_usd":0.074,"inferens_markup_usd":0.000}
 ```
@@ -63,11 +63,11 @@ Customer workspaces run inside the customer's own UK/EU cloud tenancy and emit p
 ### Published UK B2B Subscription Plans (GBP, ex UK VAT)
 
 - **Scoped Pilot (`30–90 days`):** 2-Business-Day setup on 1 non-production repository under a 2-page England & Wales Pilot Order Form (`0%` BYOK markup).
-- **Team Runtime (`£1,500 / month`):** Up to 25 engineer seats (`£0/seat`, `0%` BYOK markup), Google Workspace & GitHub OAuth SSO, sandbox & MCP gateway, nightly regression suite, immutable audit log & automated health SLA (`≤2 Business Day` UK support).
-- **Studio Platform (`£3,000 / month`):** Up to 75 engineer seats (`0%` BYOK markup), Google / GitHub / OIDC SSO, multi-workspace orchestration & scaffolding, custom approval matrices, 12m licence & priority async SLA (`≤1 Business Day`, Mon–Fri 09:00–18:00 UK).
-- **Enterprise Rack (`£10,000 / month`):** Unlimited group seats & repositories, dedicated single-tenant UK/EU VPC deployment, SAML 2.0 / SCIM SSO (`Okta` / `Microsoft Entra ID`), audit exports, and `99.9%` control-plane & registry pull availability SLA target (under Enterprise SLA Schedule; excludes customer VPC & upstream BYOK APIs).
+- **Team Runtime (`£1,500 / month`):** Up to 25 engineer seats (`£0/seat`, `0%` BYOK markup), Google Workspace & GitHub OAuth SSO, sandbox & MCP gateway, nightly regression suite, immutable audit log & UK support response target (`≤2 Business Days`).
+- **Studio Platform (`£3,000 / month`):** Up to 75 engineer seats (`0%` BYOK markup), Google / GitHub / OIDC SSO, multi-workspace orchestration & scaffolding, custom approval matrices, 12m licence & priority UK support target (`≤1 Business Day`, Mon–Fri 09:00–18:00 UK).
+- **Enterprise Rack (`£10,000 / month`):** Unlimited group seats & repositories, dedicated single-tenant UK/EU VPC deployment, SAML 2.0 / SCIM SSO (`Okta` / `Microsoft Entra ID`), audit exports, and `99.9%` control-plane & registry pull availability target (contractual SLA & service-credit schedule available on Enterprise Order Forms; excludes customer VPC & upstream BYOK APIs).
 
-*Audit & Certification Posture:* Incorporated on 30 November 2026, Inferens relies on architectural customer-VPC BYOK isolation (zero vendor custody of production repositories by default) and does not claim third-party SOC 2 or ISO 27001 certification at its current stage.
+*Trust, Anti-Poisoning & Continuity Posture ([`inferens.ai/trust`](https://inferens.ai/trust/)):* Incorporated on 30 November 2026, Inferens relies on architectural customer-VPC BYOK isolation (zero vendor custody of production repositories by default), plans UK NCSC Cyber Essentials via IASME in Q1 2027, and does not claim third-party SOC 2 or ISO 27001 certification at its current stage. Full BYOK threat model, `autodream` anti-poisoning / anti-self-certification contracts (`FORBIDDEN_LEARNER_TOOLS`, `EVALUATOR_ONLY_KEYS`, fail-closed `DreamApplyUnavailableError`), UK GDPR Art. 28 sub-processors, 3-layer sole-director continuity arrangements, and RFC 9116 vulnerability disclosure policy are published at [`https://inferens.ai/trust/`](https://inferens.ai/trust/).
 
 ---
 
